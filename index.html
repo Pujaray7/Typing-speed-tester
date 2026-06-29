@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="start-overlay" id="startOverlay">
+        <div class="start-card">
+
+            <h1>⌨️ Typing Speed Test</h1>
+            <p>Choose your settings before starting.</p>
+
+            <div class="input-group">
+                <label>Time</label>
+
+                <select id="timeSelect">
+                    <option value="30">30 Seconds</option>
+                    <option value="60" selected>60 Seconds</option>
+                    <option value="120">120 Seconds</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Difficulty</label>
+
+                <select id="difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+
+            <button id="startBtn">
+                Start Test
+            </button>
+
+        </div>
+    </div>
+    <div class="container">
+
+        <div class="top-bar">
+            <h3>Typing Speed Test</h3>
+            <button id="themeBtn">🌙 </button>
+            <div class="timer">
+                ⏰ <span id="time">60</span>s
+            </div>
+        </div>
+        <div class="typingContent">
+            <p id="paragraph"></p>
+
+            <textarea id="input" placeholder="Start typing here..."></textarea>
+        </div>
+        <div class="overlay" id="overlay">
+            <div class="timeout-card">
+                <div class="icon">⏰</div>
+
+                <h2>Time's Up!</h2>
+
+                <p>
+                    Your typing test has ended.
+                    Click the button below to view your result.
+                </p>
+
+                <button id="showResultBtn">Show Result</button>
+            </div>
+        </div>
+        <div class="result">
+
+
+
+            <p>WPM : <span id="wpm">0</span></p>
+
+            <p>Accuracy : <span id="accuracy">100</span>%</p>
+
+            <p>Mistakes : <span id="mistakes">0</span></p>
+
+        </div>
+        <div class="btns">
+            <button id="restart">Restart</button>
+            <button id="endTest">End Test</button>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
